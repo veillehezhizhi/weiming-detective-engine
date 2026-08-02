@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+data/detective-game/
+data/detective-generation/
+data/detective-case-packs/approved/*.json
+data/detective-case-packs/drafts/
+data/detective-case-packs/rejected/
+*.log
+.DS_Store

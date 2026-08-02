@@ -1,0 +1,17 @@
+{
+  "name": "weiming-detective-engine",
+  "version": "0.1.1",
+  "description": "未明档案：可生成案件、自由调查并保持连续性的侦探游戏后端",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/test-detective-engine.js && node scripts/test-detective-routes.js && node scripts/test-detective-generation-manager.js && node scripts/smoke-test.js",
+    "check:secrets": "node scripts/check-secrets.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "private": false
+}
